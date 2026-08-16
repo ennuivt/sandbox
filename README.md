@@ -1,2 +1,2 @@
 # sandbox
-First github repository
+First git repository
